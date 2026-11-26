@@ -1,1 +1,5 @@
-pandas\nnetworkx>=3.2,<4\nscikit-learn\nstreamlit==1.40.2\npyvis\n
+pandas
+networkx>=3.2,<4
+scikit-learn
+streamlit==1.40.2
+pyvis
